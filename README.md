@@ -2,7 +2,7 @@
 
 I'm **Zaineb Dagdoug**, an IT engineering student at the National School of Engineering of Tunis (ENIT), focused on cloud security and DevOps, and President of **SecuriNets ENIT**.
 
-I'm currently building an industry-specific cyber range for adversary emulation.
+I'm currently building an industry-specific automated cyber range for adversary emulation.
 
 I'm looking for an **engineering internship** and I'm open to relocating internationally.
 
