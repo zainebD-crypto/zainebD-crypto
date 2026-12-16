@@ -6,13 +6,6 @@ I'm currently building an industry-specific cyber range for adversary emulation,
 
 I'm looking for an **engineering internship** and I'm open to relocating internationally.
 
-## Projects
-
-- **Cyber Range Automation** *(in progress, expected April 2027)*: an on-demand AWS range using Terraform, Packer and Ansible, with Finance, Healthcare and ICS/OT threat environments mapped to MITRE ATT&CK, and a detection pipeline based on Elastic Stack, Suricata and Zeek.
-- **Network Enumeration Platform** *(internship, National Cybersecurity Agency)*: a modular Flask tool for host, service, SMB share and Active Directory enumeration.
-- **Active Directory Lab**: a multi-tier enterprise-style environment with GPOs, role-based access control and hardening tests.
-- **LLM Poisoning Detection**: research on data poisoning attacks and detection in LLM training pipelines.
-
 ## Skills
 
 **Languages:**
