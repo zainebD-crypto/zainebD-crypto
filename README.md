@@ -31,10 +31,6 @@ I'm looking for an **engineering internship** and I'm open to relocating interna
 
 **AI & ML:** PyTorch · Hugging Face · Transformers · scikit-learn · LoRA / PEFT
 
-## Certifications
-
-- Applications of AI for Predictive Maintenance, NVIDIA Deep Learning Institute
-- CompTIA Security+ and CJCA *(in progress)*
 
 ## Reach me
 
